@@ -1,0 +1,27 @@
+# ARA 2934 — Home Guardian · Rest
+# Local-first: household lists live in the browser, never in git.
+
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Local data & exports
+*.local.json
+exports/
+backup/
+
+# Logs & temp
+*.log
+tmp/
+.temp/
